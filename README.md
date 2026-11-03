@@ -27,14 +27,14 @@ This question was born from a personal frustration: Living near the Red Line but
 
 ## Geospatial Methodology
 
-A key challenge in this project was working with two datasets that used **different coordinate systems**:
+A challenge I found in this project was working with two datasets that used **different coordinate systems**:
 
 - The light rail station dataset used **ITM (EPSG:2039)**, Israel's national coordinate system
 - The intercity train station dataset used **WGS84 (EPSG:4326)**, the standard latitude/longitude system used globally
 
-To verify station locations and confirm data accuracy, coordinates were **reverse geocoded** using the `geopy` library — converting raw coordinate pairs into real-world addresses. This allowed cross-referencing against known station names (e.g., confirming that coordinates `32.073348, 34.793203` corresponded to HaShalom station by pasting them into Google Maps).
+To verify station locations and confirm data accuracy, coordinates were **reverse geocoded** using the `geopy` library: converting raw coordinate pairs into real-world addresses. This allowed cross-referencing against known station names (e.g., confirming that coordinates `32.073348, 34.793203` corresponded to HaShalom station by pasting them into Google Maps).
 
-After verifying the data, ITM coordinates were converted to WGS84 using the `pyproj` library, enabling consistent distance calculations across both datasets using the **geodesic distance** formula.
+After verifying the data, ITM coordinates were converted to WGS84 using the `pyproj` library, enabling consistent distance calculations across both datasets using the geodesic distance formula.
 
 ---
 
@@ -51,7 +51,7 @@ After verifying the data, ITM coordinates were converted to WGS84 using the `pyp
 
 **Intercity rail connectivity is unequal across Tel Aviv's Red Line.**
 
-Only 3 out of 10 existing light rail stations are within a 10-minute walk (800 meters) of an intercity train station. The northern end of the Red Line is particularly disconnected — Gesher Em HaMoshavot sits nearly 4 kilometers from the nearest intercity station, a roughly 50-minute walk.
+Only 3 out of 10 existing light rail stations are within a 10-minute walk (800 meters) of an intercity train station. The northern end of the Red Line is particularly disconnected, Gesher Em HaMoshavot sits ~4 kilometers from the nearest intercity station, a roughly 50-minute walk.
 
 | Light Rail Station | Distance to Nearest Intercity Station |
 |---|---|
@@ -72,7 +72,7 @@ Only 3 out of 10 existing light rail stations are within a 10-minute walk (800 m
 
 ## Business / Planning Implication
 
-These findings reinforce the urgency of Tel Aviv's planned light rail expansion. The current network leaves large portions of the city with poor intercity connectivity - a gap that disproportionately affects residents in northern Tel Aviv neighborhoods who must travel long distances just to access intercity rail.
+These findings reinforce the urgency of Tel Aviv's planned light rail expansion. The current network is leaving large portions of the city with poor intercity connectivity, which is a gap that disproportionately affects residents in north Tel Aviv neighborhoods who need to travel long distances just to access intercity rail.
 
 ---
 
@@ -89,7 +89,7 @@ israel-transit-analysis/
 
 ## About
 
-This project was built as part of a data analytics portfolio to demonstrate skills in geospatial data analysis, coordinate system conversion, distance calculations, and business-oriented storytelling with real-world public transit data.
+This project was built as part of a data analytics portfolio to demonstrate my skills in geospatial data analysis, coordinate system conversion, distance calculations, and business-oriented storytelling with real-world public transit data.
 
 ## Tools Used
 Python · Pandas · Matplotlib · Seaborn · Jupyter Notebook
