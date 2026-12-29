@@ -4,6 +4,8 @@
 
 ![Walking distance from each Red Line stop to the nearest intercity train station](corrected_distances.png)
 
+**[Read the article](https://sadiegberg.github.io/israel-transit-analysis/)**, with an interactive map of every stop.
+
 ## Why I made this
 
 When I lived in central Tel Aviv, catching a train to Jerusalem began with a walk to HaShalom station. It took about 30 minutes and felt like much more. The alternative was the bus, and I never knew if it would come on time or have room.
@@ -98,6 +100,7 @@ The walking distances are saved in the repo, so the notebook runs without callin
 | File | What it is |
 |---|---|
 | `analysis.ipynb` | The full analysis |
+| `docs/index.html` | The article |
 | `corrected_results.csv` | The result for each stop |
 | `corrected_distances.png` | The chart above |
 | `walking_distances.csv` | Saved walking distances |
