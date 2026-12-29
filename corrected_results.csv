@@ -1,0 +1,35 @@
+Stop,CityName,Nearest_by_walk,Walk_m,Walk_min,Straight_m,Nearest_by_line,Within_10_min_walk
+Petah Tikva CBS,פתח תקווה,Petah Tikva Kiryat Aryeh,3573,45,2362,Petah Tikva Segula,False
+Pinsker,פתח תקווה,Petah Tikva Kiryat Aryeh,3280,41,2273,Petah Tikva Kiryat Aryeh,False
+Krol,פתח תקווה,Petah Tikva Kiryat Aryeh,2936,37,2092,Petah Tikva Kiryat Aryeh,False
+Dankner,פתח תקווה,Petah Tikva Kiryat Aryeh,2649,33,1903,Petah Tikva Kiryat Aryeh,False
+Beilinson,פתח תקווה,Petah Tikva Kiryat Aryeh,2353,29,1682,Petah Tikva Kiryat Aryeh,False
+Shaham,פתח תקווה,Petah Tikva Kiryat Aryeh,2195,27,1603,Petah Tikva Kiryat Aryeh,False
+Shenkar,פתח תקווה,Petah Tikva Kiryat Aryeh,2588,32,1780,Petah Tikva Kiryat Aryeh,False
+Kiryat Aryeh,פתח תקווה,Petah Tikva Kiryat Aryeh,271,3,129,Petah Tikva Kiryat Aryeh,True
+Em HaMoshavot Bridge,בני ברק,Petah Tikva Kiryat Aryeh,2585,32,1564,Bnei Brak,False
+Aharonovich,בני ברק,Bnei Brak,2248,28,1351,Bnei Brak,False
+Ben Gurion,בני ברק,Bnei Brak,2104,26,1418,Bnei Brak,False
+Bialik,רמת גן,Tel Aviv Savidor Center,1633,20,1365,Tel Aviv Savidor Center,False
+Abba Hillel,רמת גן,Tel Aviv Savidor Center,492,6,434,Tel Aviv Savidor Center,True
+Arlozoroff,תל אביב -יפו,Tel Aviv Savidor Center,493,6,279,Tel Aviv Savidor Center,True
+Shaul HaMelech,תל אביב -יפו,Tel Aviv HaShalom,460,6,300,Tel Aviv HaShalom,True
+Yehudit,תל אביב -יפו,Tel Aviv HaShalom,642,8,485,Tel Aviv HaShalom,True
+Carlebach,תל אביב -יפו,Tel Aviv HaShalom,1452,18,1183,Tel Aviv HaHagana,False
+Allenby,תל אביב -יפו,Tel Aviv HaHagana,1454,18,1322,Tel Aviv HaHagana,False
+Elifelet,תל אביב -יפו,Tel Aviv HaHagana,2459,31,2112,Tel Aviv HaHagana,False
+Shalma,תל אביב -יפו,Tel Aviv HaHagana,2624,33,2094,Holon Wolfson,False
+Bloomfield Stadium,תל אביב -יפו,Holon Wolfson,2232,28,1646,Holon Wolfson,False
+Ehrlich,תל אביב -יפו,Holon Wolfson,1724,22,1180,Holon Wolfson,False
+Isakov,תל אביב -יפו,Holon Wolfson,1121,14,787,Holon Wolfson,False
+HaBesht,תל אביב -יפו,Holon Wolfson,704,9,520,Holon Wolfson,True
+Mahrozet,תל אביב -יפו,Holon Wolfson,1074,13,810,Holon Wolfson,False
+HaAtzma'ut,בת ים,Holon Wolfson,1848,23,1297,Holon Wolfson,False
+Rothschild,בת ים,Holon Wolfson,2350,29,1741,Holon Wolfson,False
+Jabotinsky,בת ים,Bat Yam Yoseftal,2337,29,1941,Bat Yam Yoseftal,False
+Balfour,בת ים,Bat Yam Yoseftal,1915,24,1666,Bat Yam Yoseftal,False
+Binyamin,בת ים,Bat Yam Yoseftal,1549,19,1304,Bat Yam Yoseftal,False
+Yoseftal,בת ים,Bat Yam Yoseftal,1126,14,935,Bat Yam Yoseftal,False
+Kaf Tet BeNovember,בת ים,Bat Yam Yoseftal,1561,20,1078,Bat Yam Yoseftal,False
+HeAmal,בת ים,Bat Yam Komemiyut,1376,17,1123,Bat Yam Komemiyut,False
+HaKomemiyut,בת ים,Bat Yam Komemiyut,1482,19,1196,Bat Yam Komemiyut,False
